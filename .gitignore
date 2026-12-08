@@ -1,0 +1,9 @@
+node_modules
+.next
+out
+.env
+.env.local
+data/guest-uploads/*
+!data/guest-uploads/.gitkeep
+*.log
+.DS_Store
